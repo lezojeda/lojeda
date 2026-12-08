@@ -1,5 +1,5 @@
 ---
-title: And deah shall have no dominion
+title: And death shall have no dominion
 author: Dylan Thomas
 ---
 

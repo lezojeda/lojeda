@@ -1,5 +1,5 @@
 ---
-title: ozymandias
+title: Ozymandias
 author: Percy Bysshe Shelley
 ---
 
