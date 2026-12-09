@@ -1,18 +1,12 @@
 ---
-import { type CollectionEntry, getCollection } from "astro:content";
+import { type CollectionEntry } from "astro:content";
 import BlogPost from "../../../layouts/BlogPost.astro";
 import { getLangFromUrl } from "../../../i18n/utils";
 import TableOfContents from "../../../components/TableOfContents.astro";
+import { getBlogPaths } from "../../../utils/blogPaths";
 
 export async function getStaticPaths() {
-    const posts = await getCollection("blog");
-
-    const paths = posts.map(page => {
-        const [lang, ...slug] = page.slug.split("/");
-        return { params: { lang, slug: slug.join("/") || undefined }, props: page };
-    });
-
-    return paths;
+    return getBlogPaths("es");
 }
 type Props = CollectionEntry<"blog">;
 
