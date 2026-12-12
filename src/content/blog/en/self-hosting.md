@@ -58,7 +58,7 @@ This personal site used to be hosted on GitHub Pages, but mostly as a hobby, for
 
 Maybe at some point I’ll replace what Cloudflare is doing for me now, but for the moment it saves me from dealing with NAT, my dynamic IP, ISP router configuration, bots, and so on.
 
-After moving away from GitHub Pages and onto nginx, [serving this](https://lojeda.co/asteroids) became trivial compared to what I would’ve had to do before.
+After moving away from GitHub Pages and onto nginx, [serving this](/asteroids) became trivial compared to what I would’ve had to do before.
 
 Since I’d like to add more routes in the future with projects or anything else I might want to share — for example recipes written in Markdown that I keep in Obsidian — moving to nginx felt like the better long-term setup.
 

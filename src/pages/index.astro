@@ -2,11 +2,12 @@
 import Posts from "../components/Posts.astro";
 import Base from "../layouts/Base.astro";
 import { getCollection, type CollectionEntry } from "astro:content";
+import { isDraftVisible } from "../utils/drafts";
 
-const posts: CollectionEntry<"blog">[] = await getCollection("blog", ({ id, data }) => {
-	const shouldShowDraft = import.meta.env.PROD ? data.draft !== true : true;
-	return id.startsWith("en/") && shouldShowDraft;
-});
+const posts: CollectionEntry<"blog">[] = await getCollection(
+	"blog",
+	entry => entry.id.startsWith("en/") && isDraftVisible(entry)
+);
 ---
 
 <Base>

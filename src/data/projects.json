@@ -45,11 +45,11 @@
 		"year": 2023,
 		"es": {
 			"title": "Página Personal",
-			"description": "El sitio web que estás viendo actualmente. La primera versión utilizaba Jekyll pero luego fue migrada a Astro. Servida desde mi server casero via nginx en lojeda.co."
+			"description": "El sitio web que estás viendo actualmente. La primera versión utilizaba Jekyll pero luego fue migrada a Astro. Servida desde mi server casero via nginx en mi dominio."
 		},
 		"en": {
 			"title": "Personal website",
-			"description": "The website you are currently seeing. The first version used Jekyll but I've migrated to Astro. Served from my home server via nginx in lojeda.co."
+			"description": "The website you are currently seeing. The first version used Jekyll but I've migrated to Astro. Served from my home server via nginx on my own domain."
 		}
 	},
 	{

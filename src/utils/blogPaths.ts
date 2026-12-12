@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from "astro:content";
+import { isDraftVisible } from "./drafts";
 
 type BlogLang = "en" | "es";
 
@@ -18,6 +19,7 @@ export async function getBlogPaths(lang: BlogLang) {
 			const id = post.id.replace(/\.(md|mdx)$/, "");
 
 			if (id.split("/")[0] !== lang) return [];
+			if (!isDraftVisible(post)) return [];
 
 			const slug = post.slug ?? id;
 			const rest = slug.startsWith(prefix) ? slug.slice(prefix.length) : slug;

@@ -36,7 +36,7 @@ La temperatura y humedad relativa visualizadas en Grafana del cuarto donde tengo
 ## nginx
 Anteriormente tenía esta página personal hosteada en GitHub Pages pero por hobbie, aprendizaje y gusto ahora está servida a través de un [túnel de cloudflare](https://developers.cloudflare.com/tunnel/) hacia una instancia de nginx corriendo en la mini PC. Capaz en un futuro me tome la molestia de configurar lo que ahora está haciendo Cloudflare pero hoy me evita lidiar con NAT, mi IP dinámica, configurar el router de mi ISP, bots, etc.
 
-Después de pasarla de GitHub Pages a nginx [servir esto](https://lojeda.co/asteroids) fue trivial a comparación de lo que tendría que haber hecho de la forma anterior. Como a futuro quiero agregar más rutas con proyectos o cualquier cosa que quisiera compartir como recetas en formato .md que manejo en Obsidian migré a una solución con nginx.
+Después de pasarla de GitHub Pages a nginx [servir esto](/asteroids) fue trivial a comparación de lo que tendría que haber hecho de la forma anterior. Como a futuro quiero agregar más rutas con proyectos o cualquier cosa que quisiera compartir como recetas en formato .md que manejo en Obsidian migré a una solución con nginx.
 ## [samba](https://en.wikipedia.org/wiki/Samba_(software))
 Una implementación de software libre del protocolo SMB usado en Windows. Tener una instancia de este programa en la mini pc me permite mapear un drive en mi PC de escritorio al HDD Toshiba para cuando necesito mover o copiar un archivo o carpeta más fácilmente.
 

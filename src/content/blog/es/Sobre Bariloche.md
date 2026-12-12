@@ -29,7 +29,7 @@ Cuántos lugares para estar verdaderamente _solo_ y en _silencio_, sin contar la
 
 Son ejemplos básicos que fui acumulando estos meses de pensar sobre esto. De nuevo, hay quienes no les molesta, creen que no, no les importa, pero para mi es algo que afecta a más gente de la que se cree, solo que puede ser otro caso de condiciones no llevadas al consciente ni verbalizadas pero que existen al fin y al cabo.
 
-Si bien todavía sigo en una especie de luna de miel que acompaña a todo cambio hacia un ambiente novedoso, siento que soy una de esas tantas personas que no pueden tolerar vivir en lugares tan masivos como el AMBA salvo sea con algún tipo de vicio para tolerar el **quilombo**, la sobreestimulación, la falta de espacios realmente tranquilos y paisajes que despierten el sentimiento [sublime](https://lojeda.co/es/blog/sublime/).
+Si bien todavía sigo en una especie de luna de miel que acompaña a todo cambio hacia un ambiente novedoso, siento que soy una de esas tantas personas que no pueden tolerar vivir en lugares tan masivos como el AMBA salvo sea con algún tipo de vicio para tolerar el **quilombo**, la sobreestimulación, la falta de espacios realmente tranquilos y paisajes que despierten el sentimiento [sublime](/es/blog/sublime/).
 
 Tarde o temprano me va a llegar el maldito y bendito acostumbramiento a todo que tenemos las personas. Pero prefiero acostumbrarme a esto que a la vida en BA. Y si no es acá donde tengo que estar probaré en otra parte.
 

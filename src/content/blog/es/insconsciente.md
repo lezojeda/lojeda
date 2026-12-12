@@ -12,7 +12,7 @@ Producto de la segunda mayor crisis existencial en mi vida (y espero la última,
 
 Empecé leyendo El Libro Rojo, escrito durante la primera guerra mundial alrededor de 1914. Me encontré con que era demasiado complicado y esotérico ya que fue escrito durante la confrontación de Jung con su inconsciente y contiene numerosas metáforas, simbolismo y sueños sin brindar demasiado contexto. Siguiendo recomendaciones, lo pausé, comencé por el El Hombre y sus Símbolos y luego Recuerdos, Sueños, Pensamientos.
 
-Entre las cosas más importantes que me llevo de sus ideas es el no subestimar el inconsciente, su importancia, aprender a conectar con el mismo, escucharlo y no ignorarlo. Por algo es uno de los consejos que daría a mi [yo de 18 años](https://lojeda.co/es/blog/consejos-18/).
+Entre las cosas más importantes que me llevo de sus ideas es el no subestimar el inconsciente, su importancia, aprender a conectar con el mismo, escucharlo y no ignorarlo. Por algo es uno de los consejos que daría a mi [yo de 18 años](/es/blog/consejos-18/).
 
 Inconsciente, intuición, instinto, "corazonada"... son todas palabras que refieren aproximadamente al mismo fenómeno psíquico. El origen de ideas, pensamientos, planes, miedos, etc. que muchas veces tenemos y de los cuales somos *conscientes* pero no podemos explicar de donde vinieron.
 
