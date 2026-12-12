@@ -2,6 +2,51 @@
 	{
 		"2026": [
 			{
+				"title": "Modern Man in Search of a Soul",
+				"link": "https://www.goodreads.com/book/show/646175.Modern_Man_in_Search_of_a_Soul",
+				"genres": [
+					"psychology",
+					"philosophy",
+					"nonfiction"
+				],
+				"status": "2026-11-21T00:00:00.000Z",
+				"author": "Carl Jung",
+				"loved": "true"
+			},
+			{
+				"title": "The Haunting of Hill House",
+				"link": "https://www.goodreads.com/book/show/89717.The_Haunting_of_Hill_House",
+				"genres": [
+					"horror",
+					"gothic",
+					"classics"
+				],
+				"status": "2026-10-03T00:00:00.000Z",
+				"author": "Shirley Jackson"
+			},
+			{
+				"title": "Joyland",
+				"link": "https://www.goodreads.com/book/show/13596166",
+				"genres": [
+					"horror",
+					"mystery",
+					"fiction"
+				],
+				"status": "2026-08-14T00:00:00.000Z",
+				"author": "Stephen King"
+			},
+			{
+				"title": "The Ascent of Money: A Financial History of the World",
+				"link": "https://www.goodreads.com/search?q=The+Ascent+of+Money+Niall+Ferguson",
+				"genres": [
+					"history",
+					"economics",
+					"nonfiction"
+				],
+				"status": "2026-07-27T00:00:00.000Z",
+				"author": "Niall Ferguson"
+			},
+			{
 				"title": "SPQR",
 				"link": "https://www.goodreads.com/book/show/42442999-spqr",
 				"genres": [
