@@ -25,6 +25,9 @@ const isHalloween = checkMonth(9);
 <html lang={lang}>
 	<head>
 		<script is:inline>
+			document.documentElement.classList.add("js");
+		</script>
+		<script is:inline>
 			function setDraculaThemeInOctober() {
 				const month = new Date().getMonth();
 				if (month === 9) {

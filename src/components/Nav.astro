@@ -86,27 +86,48 @@ const translatePath = useTranslatedPath(lang);
             background-color: var(--body);
             border-bottom: 2px solid var(--border);
             border-top: 1px solid var(--border);
-            height: 100%;
             padding: var(--space-sm) 0;
+        }
+
+        html.js nav {
+            height: 100%;
             position: fixed;
             transform: translateX(100%) translateY(2px);
+            visibility: hidden;
             width: 100%;
         }
 
-        nav.slide {
-            transition: transform 0.3s 0.1s;
+        html.js nav.slide {
             transform: translateX(0);
+            visibility: visible;
+            transition: transform 0.3s 0.1s, visibility 0s;
         }
 
-        ul {
+        html.js ul {
             display: block;
             gap: 16px;
             width: 100%;
         }
 
-        li {
+        html.js li {
             margin: 12px 0;
             text-align: center;
+        }
+
+        html:not(.js) ul {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px 12px;
+            padding: 0 var(--space-md);
+            width: 100%;
+        }
+
+        html:not(.js) li {
+            text-align: center;
+        }
+
+        html:not(.js) ul > .mobile {
+            grid-column: 1 / -1;
         }
     }
 </style>
