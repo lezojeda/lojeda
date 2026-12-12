@@ -8,4 +8,4 @@ git pull
 npm install
 npm run build
 
-rsync -av --delete dist/ /var/www/lojeda/
+rsync -av --delete dist/ /var/www/lezojeda/
