@@ -10,6 +10,8 @@ export default function DateComponent() {
 	const debouncedDate = useDebouncedValue(dateString, 700);
 	const debouncedTime = useDebouncedValue(timeString, 700);
 
+	const dateValue = /^\d{4}-\d{2}-\d{2}$/.test(dateString) ? dateString : "";
+
 	const handleDateChange = e => {
 		setDateString(e.target.value);
 	};
@@ -44,10 +46,10 @@ export default function DateComponent() {
 
 	return (
 		<div>
-			<input type="text" onInput={handleDateChange} />
+			<input type="text" value={dateString} onChange={handleDateChange} />
 			<div>
-				<input type="date" onChange={handleDateChange} />
-				<input type="time" step="1" onChange={handleTimeChange} />
+				<input type="date" value={dateValue} onChange={handleDateChange} />
+				<input type="time" step="1" value={timeString} onChange={handleTimeChange} />
 				{invalidDate && (
 					<p className="error">La fecha ingresada no es válida</p>
 				)}
