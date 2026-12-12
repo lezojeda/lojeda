@@ -39,9 +39,7 @@ const tags = [
 		{
 			posts.map(p => (
 				<>
-					<li
-						class={`flex-center justify-between ${p.data?.tags ? " " + p.data.tags.join(" ") : ""}`}
-					>
+					<li class="flex-center justify-between" data-post-tags={p.data.tags?.join(",") ?? ""}>
 						<h3>
 							<a
 								href={`blog/${p.slug.substring(p.slug.lastIndexOf("/") + 1)}`}

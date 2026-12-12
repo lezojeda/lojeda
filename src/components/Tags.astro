@@ -3,47 +3,41 @@ const { tags } = Astro.props;
 ---
 
 <script>
-    function filterPostsByTag(evt: any) {
-        let selectedTag = evt.currentTarget.getAttribute("data-type");
-        let tagElement = document.getElementById("tags");
-        if (!tagElement) return;
-        
-        let tags = tagElement.dataset.tags;
-        
-        if (!tags) return;
+	const tagsRoot = document.getElementById("tags");
+	const posts = document.querySelectorAll<HTMLElement>("[data-post-tags]");
+	let activeTag: string | null = null;
 
-        const tagsArray = tags.split(",");
-        tagsArray.splice(tagsArray.indexOf(selectedTag), 1); // remove selected tag
+	function applyFilter(tag: string | null) {
+		activeTag = activeTag === tag ? null : tag;
 
-        tagsArray.forEach(t => {
-            const elementsToHide = document.getElementsByClassName(
-                t
-            ) as HTMLCollectionOf<HTMLElement>;
-            for (let i = 0; i < elementsToHide.length; i++) {
-                elementsToHide[i].style.display = "none";
-            }
-        });
+		posts.forEach(post => {
+			const postTags = post.dataset.postTags?.split(",") ?? [];
+			const matches = activeTag !== null && postTags.includes(activeTag);
+			post.style.display = activeTag === null || matches ? "" : "none";
+		});
 
-        let elementsToShow = document.getElementsByClassName(
-            selectedTag
-        ) as HTMLCollectionOf<HTMLElement>;
-        for (let i = 0; i < elementsToShow.length; i++) {
-            elementsToShow[i].style.display = "flex";
-        }
-    }
+		tagsRoot?.querySelectorAll<HTMLButtonElement>("button").forEach(button => {
+			button.setAttribute("aria-pressed", String(button.dataset.type === activeTag));
+		});
+	}
 
-    const input = document.querySelectorAll("#tag-filter");
-    input.forEach(e => {
-        e.addEventListener("click", filterPostsByTag);
-    });
+	tagsRoot?.querySelectorAll<HTMLButtonElement>("button").forEach(button => {
+		button.addEventListener("click", () => applyFilter(button.dataset.type ?? null));
+	});
 </script>
 
-<div id="tags" data-tags={tags}>
-    {
-        tags.map((t: string) => (
-            <button class="tertiary text--md" id="tag-filter" data-type={t}>
-                #{t}
-            </button>
-        ))
-    }
+<div id="tags">
+	{
+		tags.map((t: string) => (
+			<button class="tertiary text--md" data-type={t} aria-pressed="false">
+				#{t}
+			</button>
+		))
+	}
 </div>
+
+<style>
+	button[aria-pressed="true"] {
+		font-weight: bold;
+	}
+</style>
