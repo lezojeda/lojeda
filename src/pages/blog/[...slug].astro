@@ -1,7 +1,6 @@
 ---
 import { type CollectionEntry } from "astro:content";
 import BlogPost from "../../layouts/BlogPost.astro";
-import { getLangFromUrl } from "../../i18n/utils";
 import TableOfContents from "../../components/TableOfContents.astro";
 import { getBlogPaths } from "../../utils/blogPaths";
 
@@ -10,12 +9,11 @@ export async function getStaticPaths() {
 }
 type Props = CollectionEntry<"blog">;
 
-const lang = getLangFromUrl(Astro.url);
 const post = Astro.props;
 const { Content, headings } = await post.render();
 ---
 
-<BlogPost lang={lang} {...post.data}>
+<BlogPost {...post.data}>
     {post.data.useHeadings && headings && headings.length ? 
         <TableOfContents headings={headings} /> : <></>
     }

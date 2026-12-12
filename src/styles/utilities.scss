@@ -32,15 +32,15 @@
 }
 
 .mobile {
-	display: block;
-
-	@media (min-width: $mobile) {
-		display: none;
-	}
+	display: none;
 }
 
-.laptop {
-	@media (max-width: $mobile) {
+@media (max-width: $mobile) {
+	.mobile {
+		display: block;
+	}
+
+	.laptop {
 		display: none;
 	}
 }

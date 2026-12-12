@@ -2,10 +2,12 @@
 import type { CollectionEntry } from "astro:content";
 import FormattedDate from "../components/FormattedDate.astro";
 import Base from "./Base.astro";
+import { getLangFromUrl, useTranslations } from "../i18n/utils";
 
-type Props = CollectionEntry<"blog">["data"] & { lang: string };
+type Props = CollectionEntry<"blog">["data"];
 
 const { title, pubDate, updatedDate } = Astro.props;
+const t = useTranslations(getLangFromUrl(Astro.url));
 ---
 
 <Base>
@@ -16,7 +18,7 @@ const { title, pubDate, updatedDate } = Astro.props;
                 {
                     updatedDate && (
                         <div class="last-updated-on">
-                            Last updated on <FormattedDate pubDate={updatedDate} />
+                            {t("last updated on")} <FormattedDate pubDate={updatedDate} />
                         </div>
                     )
                 }
