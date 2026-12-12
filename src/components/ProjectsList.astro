@@ -13,7 +13,7 @@ const t = useTranslations(lang);
                     <div class="project-year">
                         {p.year}
                         {p.finished && p.finished !== p.year ? (
-                            <span>—{p.year}</span>
+                            <span>—{p.finished}</span>
                         ) : !p.finished ? (
                             <span>—</span>
                         ) : null}
