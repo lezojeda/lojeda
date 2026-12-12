@@ -68,7 +68,9 @@ export default function Sierpinski() {
 					</option>
 				))}
 			</select>
-			<SierpinskiTriangle size={size} />
+			<div style={{ maxWidth: "100%", overflowX: "auto" }}>
+				<SierpinskiTriangle size={size} />
+			</div>
 		</div>
 	);
 }
