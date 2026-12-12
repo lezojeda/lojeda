@@ -5,4 +5,4 @@ export const SITE_TITLE = new URL(siteUrl).hostname
 	.split(".")[0];
 export const MOBILE_SITE_TITLE = SITE_TITLE;
 export const SITE_DESCRIPTION =
-	"A personal web page of yet another human";
+	"The personal webpage of Lucas Ezequiel Ojeda";

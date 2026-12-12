@@ -13,10 +13,15 @@ import Header from "../components/Header.astro";
 interface Props extends Record<string, any> {
 	title?: string;
 	fullWidthMain?: boolean;
+	image?: string;
+	type?: "website" | "article";
+	published?: Date;
+	updated?: Date;
 }
 
 const lang = getLangFromUrl(Astro.url);
-const { frontmatter, title, fullWidthMain = false } = Astro.props;
+const { frontmatter, title, fullWidthMain = false, image, type, published, updated } =
+	Astro.props;
 const headTitle =
 	title || frontmatter?.title ? `${SITE_TITLE} - ${title || frontmatter?.title}` : SITE_TITLE;
 const isHalloween = checkMonth(9);
@@ -53,7 +58,14 @@ const isHalloween = checkMonth(9);
 			})();
 		</script>
 
-		<BaseHead title={headTitle} description={SITE_DESCRIPTION} />
+		<BaseHead
+			title={headTitle}
+			description={SITE_DESCRIPTION}
+			{image}
+			{type}
+			{published}
+			{updated}
+		/>
 	</head>
 
 	<body class={isHalloween ? "halloween-background" : ""}>

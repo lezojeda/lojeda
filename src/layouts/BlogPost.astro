@@ -10,7 +10,7 @@ const { title, pubDate, updatedDate } = Astro.props;
 const t = useTranslations(getLangFromUrl(Astro.url));
 ---
 
-<Base>
+<Base type="article" published={pubDate} updated={updatedDate}>
     <article>
         <div class="title">
             <div class="date">
