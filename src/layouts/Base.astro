@@ -38,32 +38,18 @@ const isHalloween = checkMonth(9);
 				return false;
 			}
 			(function () {
-				 if (setDraculaThemeInOctober()) return;
-				const theme = (() => {
-					if (
-						typeof localStorage !== "undefined" &&
-						localStorage.getItem("theme")
-					) {
-						return localStorage.getItem("theme");
-					}
-					if (
-						window.matchMedia("(prefers-color-scheme: dark)")
-							.matches
-					) {
-						return "dark";
-					}
-					return "light";
-				})();
+				if (setDraculaThemeInOctober()) return;
 
-				if (!theme) return;
+				const media = window.matchMedia("(prefers-color-scheme: dark)");
+				const apply = theme =>
+					document.documentElement.classList.toggle("dark", theme === "dark");
 
-				if (theme === "light") {
-					document.documentElement.classList.remove("dark");
-				} else {
-					document.documentElement.classList.add("dark");
-				}
+				apply(window.localStorage.getItem("theme") ?? (media.matches ? "dark" : "light"));
 
-				window.localStorage.setItem("theme", theme);
+				media.addEventListener("change", event => {
+					if (window.localStorage.getItem("theme")) return;
+					apply(event.matches ? "dark" : "light");
+				});
 			})();
 		</script>
 
