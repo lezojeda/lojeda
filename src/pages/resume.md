@@ -60,7 +60,7 @@ title: 'resume'
     - Git
     - Jest (and React Testing Library)
     - Docker
-    - Chronosphere y Datadog
+    - Chronosphere and Datadog
     - Cypress
   - **Used in personal projects/courses:**
     - Express
