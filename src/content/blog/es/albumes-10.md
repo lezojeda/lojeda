@@ -1,7 +1,7 @@
 ---
 title: Albumes de música 10/10
 pubDate: 2023-10-14
-tags: ["personal", "media"]
+tags: ["personal", "música"]
 ---
 
 Una lista de lo que considero álbumes musicales 10/10 que he escuchado a lo largo de mi vida de los que amo cada canción, nunca salteando ninguna de ellas:

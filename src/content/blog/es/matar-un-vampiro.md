@@ -1,6 +1,6 @@
 ---
 title: "Cómo matar a un vampiro"
-tags: ["misc", "libros"]
+tags: ["varios", "libros"]
 pubDate: 2024-07-16
 ---
 

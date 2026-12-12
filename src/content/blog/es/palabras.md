@@ -1,7 +1,7 @@
 ---
 title: Palabras que me gustan
 pubDate: 2024-07-09
-tags: ["misc"]
+tags: ["varios"]
 useHeadings: false
 ---
 

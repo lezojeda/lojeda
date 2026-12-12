@@ -1,7 +1,7 @@
 ---
 title: "Campo de Dalías"
 pubDate: 2025-02-18
-tags: ["books", "cosas interesantes", "libros"]
+tags: ["libros", "cosas interesantes"]
 ---
 
 Leyendo [How the World Really Works](https://www.goodreads.com/book/show/56587388-how-the-world-really-works) me enteré que en Almería, España, está el area cultivada cubierta de mayor extensión a nivel mundial. Es utilizada principalmente para tomates, melones, morrones y otras frutas y verduras cultivadas fuera de estación.

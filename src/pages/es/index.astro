@@ -1,13 +1,9 @@
 ---
 import Posts from "../../components/Posts.astro";
 import Base from "../../layouts/Base.astro";
-import { getCollection, type CollectionEntry } from "astro:content";
-import { isDraftVisible } from "../../utils/drafts";
+import { getBlogPosts } from "../../utils/blogPosts";
 
-const posts: CollectionEntry<"blog">[] = await getCollection(
-    "blog",
-    entry => entry.id.startsWith("es/") && isDraftVisible(entry)
-);
+const posts = await getBlogPosts("es");
 ---
 
 <Base>
