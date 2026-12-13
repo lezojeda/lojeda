@@ -1,7 +1,7 @@
 ---
 title: "La internet ya no es más un lugar especial"
 pubDate: 2026-11-26
-tags: ["personal"]
+tags: ["pensamientos"]
 ---
 
 TLDR: el mundo virtual/digital es cada vez más grande, y su crecimiento es quizás en desmedro del real/físico, y cuanto más crece, menos especial se hace, something something nostalgia
