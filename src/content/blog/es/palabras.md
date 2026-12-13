@@ -29,3 +29,4 @@ useHeadings: false
 - hipérbole
 - ucronía
 - anemoia
+- pareidolia

@@ -16,6 +16,7 @@ useHeadings: false
 - inane
 - thwart
 - syzygy
+- pareidolia
 
 ## spanish
 - nistagmo
